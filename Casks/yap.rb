@@ -2,16 +2,18 @@
 # frozen_string_literal: true
 
 cask "yap" do
-  version "0.1.0"
-  sha256 "3c9dbc1ba478e06d5fd812e1aaddca89c3c0fef692e4a63011266f3239b7f332"
+  arch arm: "arm64", intel: "x86_64"
 
-  url "https://github.com/suapapa/yap/releases/download/v#{version}/Yap-#{version}-arm64.dmg"
+  version "0.1.2"
+  sha256 arm:   "7e464b4489e2fd11bdbe974224dcee7dd1f689e907d6753bd753025a576b2589",
+         intel: "ab5dd477b72da0b34112f07259c4ff50a3d29e8b65b36c4e986c54aaf5dfb556"
+
+  url "https://github.com/suapapa/yap/releases/download/v#{version}/Yap-#{version}-#{arch}.dmg"
   name "YAP"
   desc "Local-first voice-to-text desktop app for macOS"
   homepage "https://github.com/suapapa/yap"
 
   depends_on macos: :ventura
-  depends_on arch: :arm64
 
   app "Yap.app"
 
