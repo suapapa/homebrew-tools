@@ -4,11 +4,11 @@
 cask "nfs-station" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.5.1-rc"
-  sha256 arm:   "b9cc0f51a9b022311b4e8a89c20ad0cf7999f6d23f795b92e6f3120d61712512",
-         intel: "fe3457b38d3f8ad250589db5b7dc3aba12fc38dfde29653b0628bafb354331ec"
+  version "0.5.1"
+  sha256 arm:   "d03ad17ae057a3e24b9e50bfebd6ee2ae28f93258c9597c404b37339b8b06e87",
+         intel: "fac45323cd3b7b1ae2ba9da2ce348256db92e2d3e99611b3af9a0c3d6d6019cb"
 
-  url "https://github.com/suapapa/nfs-station/releases/download/v0.5.1-rc/nfs-station-0.5.1-rc-#{arch}.dmg"
+  url "https://github.com/suapapa/nfs-station/releases/download/v0.5.1/nfs-station-0.5.1-#{arch}.dmg"
   name "NFS Station"
   desc "Pure Rust + GPUI desktop app for managing NFS mounts"
   homepage "https://github.com/suapapa/nfs-station"
