@@ -5,8 +5,8 @@ cask "yap" do
   arch arm: "arm64", intel: "x86_64"
 
   version "0.2.0"
-  sha256 arm:   "b493535e1532f5bad23264a90a7f324f4d6e831b1672a7ccf1875dd8f722c323",
-         intel: "013b7109a8b6b7468857803bdd839e32b34407ba51e169bf25d6745bd0e23b31"
+  sha256 arm:   "def88c045101c464add3c48a92e3b6718eb6aa8acdc9efb9d7b9bbefe547b3e6",
+         intel: "6a46b8cd5b3d991da82c16061f40d114a2384e9cb694b82ad8d6891cacd6faff"
 
   url "https://github.com/suapapa/yap/releases/download/v#{version}/Yap-#{version}-#{arch}.dmg"
   name "YAP"
