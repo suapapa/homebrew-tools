@@ -4,9 +4,9 @@
 cask "ravatar" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.3.0"
-  sha256 arm:   "587b82d173c5fee8ab381c38e01230ee93fb0fe47fcb91d44544b5251e578b87",
-         intel: "13614284ff6219d21ce040a8ef346c8012c70cd25020ec954e37497de67da470"
+  version "0.4.0"
+  sha256 arm:   "8720a80b76b14c39ef2603821b9f64d58414d6420bb41dbccb175cd6f0b1114d",
+         intel: "64baf17c1d08a03aefc76c1ba1fde2a9649cba459a2237232de9e8c876e46415"
 
   url "https://github.com/suapapa/ravatar/releases/download/v#{version}/Ravatar-#{version}-#{arch}.dmg"
   name "Ravatar"
@@ -19,8 +19,8 @@ cask "ravatar" do
   binary "#{appdir}/Ravatar.app/Contents/MacOS/ravatar"
 
   zap trash: [
-    "~/Library/Application Support/io.ravatar.ravatar",
-    "~/Library/Caches/io.ravatar.ravatar",
-    "~/Library/Preferences/io.ravatar.ravatar.plist",
+    "~/Library/Application Support/dev.homin.ravatar",
+    "~/Library/Caches/dev.homin.ravatar",
+    "~/Library/Preferences/dev.homin.ravatar.plist",
   ]
 end
