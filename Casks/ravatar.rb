@@ -4,9 +4,9 @@
 cask "ravatar" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.2.3"
-  sha256 arm:   "f4903bddf8f352e4c7e167ccdae8a964bad411cc3344863ba83e3f3e42b6fd64",
-         intel: "d75f75acede834d8f75ab927250e737e9a83cbac297c52b33f65452fedb4c470"
+  version "0.3.0"
+  sha256 arm:   "587b82d173c5fee8ab381c38e01230ee93fb0fe47fcb91d44544b5251e578b87",
+         intel: "13614284ff6219d21ce040a8ef346c8012c70cd25020ec954e37497de67da470"
 
   url "https://github.com/suapapa/ravatar/releases/download/v#{version}/Ravatar-#{version}-#{arch}.dmg"
   name "Ravatar"
