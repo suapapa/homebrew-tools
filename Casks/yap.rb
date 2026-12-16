@@ -4,9 +4,9 @@
 cask "yap" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.3.1"
-  sha256 arm:   "befa32057240588d12051a2becbe73a84ab738fd6c9deb9cc1b5b3d7a0396536",
-         intel: "74f0355e225a17c888e0b9bcc9527f00d0282ce2493abdd73086ebbffcfe366c"
+  version "0.4.0"
+  sha256 arm:   "fefceb4570a08509e9c85f22115fcae6b21f21ece6376202d2e8c0ef397116b4",
+         intel: "eb19dec620649b70d794cafd02acb074ff35222fde605aeef8f2a51381192604"
 
   url "https://github.com/suapapa/yap/releases/download/v#{version}/Yap-#{version}-#{arch}.dmg"
   name "YAP"
@@ -18,9 +18,9 @@ cask "yap" do
   app "Yap.app"
 
   zap trash: [
-    "~/Library/Application Support/io.yap.yap",
-    "~/Library/Caches/io.yap.yap",
-    "~/Library/Logs/io.yap.yap",
-    "~/Library/Preferences/io.yap.desktop.plist",
+    "~/Library/Application Support/dev.homin.yap",
+    "~/Library/Caches/dev.homin.yap",
+    "~/Library/Logs/dev.homin.yap",
+    "~/Library/Preferences/dev.homin.yap.plist",
   ]
 end
