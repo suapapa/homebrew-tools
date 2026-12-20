@@ -4,9 +4,9 @@
 cask "gaksi" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.5.0"
-  sha256 arm:   "c7b02503e83042614e256fc21e7a9f529f6b2e3ee8e83ec33d1170243c87505d",
-         intel: "afbdf9afe16a021a8aee27b856a89045c4af098a3c6a38ce97c2856307279133"
+  version "0.5.1"
+  sha256 arm:   "f1fc5024ab32f7933064d03e709439ae541ed1e3b464310a7215609d1cca75de",
+         intel: "984e4c2f82cb7b3e551b8d378d098734d23022c07d07bd39a927c73b7a1afb83"
 
   url "https://github.com/suapapa/gaksi/releases/download/v#{version}/Gaksi-#{version}-#{arch}.dmg"
   name "Gaksi"
