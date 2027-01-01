@@ -4,9 +4,9 @@
 cask "medi-folio" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.1.3"
-  sha256 arm:   "4d1c8a05d1afab3ab217f1a6e307f1347bab1907ec7e84bbf44a336a2f692a27",
-         intel: "eb10b62b21b2312662c3735e224b605236f0ffb9b277a3ae4eff1f8e80205f7c"
+  version "0.1.4"
+  sha256 arm:   "37a905e27661f2eaab80f075b42e5018f439b01fbed1c0ca855b8c190102ab1d",
+         intel: "e2f7513055f9a27cc884aae1f127c45bb113f18a979ffbbf3f91f131427dc2f3"
 
   url "https://github.com/suapapa/medi-folio/releases/download/v#{version}/MediFolio-#{version}-#{arch}.dmg"
   name "MediFolio"
