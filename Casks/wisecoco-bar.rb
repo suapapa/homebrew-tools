@@ -2,8 +2,8 @@
 # frozen_string_literal: true
 
 cask "wisecoco-bar" do
-  version "0.3.0"
-  sha256 "1fbe3082ca53d14f02040d7bd3fac5ef418d4537ce9d4e420ee67e9a8ea98369"
+  version "0.3.1"
+  sha256 "5e66d9f28098cbcb68f16ea69b3b36c2fd5c46e8a03ac00ccc880d1ef3375da6"
 
   url "https://github.com/suapapa/wisecoco14/releases/download/v#{version}/WisecocoBar-#{version}-arm64.dmg"
   name "WisecocoBar"
